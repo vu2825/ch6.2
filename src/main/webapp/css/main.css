@@ -1,0 +1,87 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  margin: 20px;                 /* căn trái, có khoảng cách */
+  font-size: 14px;              /* chữ nhỏ lại */
+}
+
+.teal { color: #2f7f7a; }
+
+h1 {
+  font-size: 28px;
+  margin: 0 0 8px;
+}
+
+h2 {
+  color: #2f7f7a;
+  margin: 16px 0 6px;
+  font-size: 18px;
+}
+
+/* Hàng input chung */
+.form .row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0;
+}
+
+/* Chỉ áp dụng cho nhãn bên trái của mỗi hàng (Email/First/Last/Select…) */
+.form .row > label {
+  width: 120px;
+  font-weight: normal;          /* nếu muốn đậm thì đổi thành 600 */
+  font-size: 14px;
+}
+
+/* Ô nhập và select */
+.form input[type="text"],
+.form input[type="email"],
+.form select {
+  flex: 0 0 260px;              /* nhỏ lại, không chiếm nhiều */
+  padding: 6px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+/* Nhóm radio: hiển thị ngang 1 hàng */
+.form .radios {
+  display: flex;
+  align-items: center;
+  gap: 20px;                    /* khoảng cách giữa các lựa chọn */
+}
+
+/* Nhãn của từng radio */
+.form .radios label {
+  width: auto;                  /* không dùng width 120px */
+  font-weight: normal !important; /* chắc chắn không in đậm */
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+}
+
+.checkbox {
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.actions { margin-top: 12px; }
+
+button {
+  padding: 6px 12px;
+  border: 1px solid #777;
+  border-radius: 4px;
+  background: #eee;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* Trang thanks.jsp – cặp key:value */
+.kv div {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 12px;
+  font-size: 14px;
+  margin: 6px 0;
+}
